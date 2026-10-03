@@ -12,6 +12,10 @@
 | `douyin.py` | 抖音：publish / comment / login | wb.py + sms.py |
 | `bili.py` | B站：refresh-cookies / publish / comment / ensure-pinned | wb.py（仅上传时）+ bili_cookies.json |
 | `shots_lint.py` | 分镜 JSON 出片前静态检查 | content-pipeline/visual.py |
+| `sync.py` | 本目录改动一键同步 Gitee+GitHub | gitee-mirror/ 工作副本 |
+
+**改完工具后**：`python3 fame/tools/sync.py "提交说明"`。Gitee 免梯子直推；
+GitHub 没梯子会失败（属预期，开梯子后重跑一次即可补上）。
 
 ## 通用前提
 
